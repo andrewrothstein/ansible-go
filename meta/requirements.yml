@@ -1,3 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# 3.2.0
 - name: andrewrothstein.unarchivedeps
-  version: 3.2.0
+  src: https://github.com/andrewrothstein/ansible-unarchivedeps.git
+  scm: git
+  version: 38cb51481ddd9e2b35c626f1cf55b032e8ac995e
